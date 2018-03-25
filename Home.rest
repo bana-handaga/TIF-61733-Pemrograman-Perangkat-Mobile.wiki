@@ -1,0 +1,37 @@
+Welcome to the TIF-61733-Pemrograman-Perangkat-Mobile
+
+[Android](https://bana.web.id/android/)
+
+*****************
+Pengantar Android
+*****************
+
+Untuk mempelajari cara kerja aplikasi, mulailah dengan `Dasar Dasar Aplikasi <https://developer.android.com/guide/components/fundamentals.html>`_.
+
+"Untuk langsung memulai pengkodean, bacalah `Membangun Aplikasi Pertama Anda <https://developer.android.com/training/basics/firstapp/index.html>`_."
+
+Android menyediakan kerangka kerja aplikasi yang kaya dan memungkinkan Anda membangun aplikasi dan game inovatif untuk perangkat seluler di lingkungan bahasa pemrograman Java. Dokumen yang tercantum di navigasi sebelah kiri menyediakan detail tentang cara membangun aplikasi menggunakan beragam Android API.
+
+Jika Anda masih baru dengan development Android, Anda perlu memahami konsep dasar berikut mengenai kerangka kerja aplikasi Android:
+
+Aplikasi menyediakan beberapa titik masuk
+=========================================
+Aplikasi Android dibangun sebagai kombinasi beragam komponen yang bisa dipanggil satu per satu. Misalnya, satu aktivitas individual menyediakan satu layar untuk antarmuka pengguna, dan layanan yang secara terpisah melakukan tugas di latar belakang.
+
+Dari satu komponen Anda bisa memulai komponen lainnya menggunakan maksud (**inten**). Anda bahkan dapat memulai satu komponen dalam aplikasi berbeda, seperti aktivitas (**activity**) dalam aplikasi peta untuk menampilkan alamat. Model ini menyediakan beberapa titik masuk untuk aplikasi tunggal dan memungkinkan setiap aplikasi untuk berfungsi sebagai "default" pengguna bagi tindakan yang dapat dipanggil aplikasi lain.
+
+Ketahui selengkapnya
+^^^^^^^^^^^^^^^^^^^^
+* `Aplikasi Dasar <https://developer.android.com/guide/components/fundamentals.html>`_
+* `Inten dan filter inten <https://developer.android.com/guide/components/intents-filters.html>`_
+* `Activity <https://developer.android.com/guide/components/activities.html>`_
+
+Aplikasi beradaptasi dengan perangkat berbeda
+=============================================
+Android menyediakan kerangka kerja aplikasi adaptif yang memungkinkan Anda menyediakan sumber daya unik bagi konfigurasi perangkat yang berbeda-beda. Misalnya, Anda bisa membuat berbagai file layout XML untuk ukuran layar yang berbeda-beda dan sistem akan menentukan layout yang akan diterapkan berdasarkan ukuran layar perangkat saat ini.
+
+Anda bisa melakukan kueri ketersediaan fitur perangkat pada waktu proses jika ada fitur aplikasi yang memerlukan perangkat keras spesifik seperti kamera. Jika diperlukan, Anda juga bisa mendeklarasikan fitur yang dibutuhkan aplikasi agar pasar aplikasi seperti Google Play Store tidak mengizinkan pemasangan pada perangkat yang tidak mendukung fitur itu.
+
+#. `Kompatibilitas Perangkat <https://developer.android.com/guide/practices/compatibility.html>`_
+#. `Ringkasan Sumber Daya <https://developer.android.com/guide/topics/resources/overview.html>`_
+#. `Ringkasan Antarmuka Pengguna <https://developer.android.com/guide/topics/ui/overview.html>`_
